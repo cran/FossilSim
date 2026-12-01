@@ -12,7 +12,7 @@ print(SAt$fossils)
 print(SAt$tree$complete)
 
 ## -----------------------------------------------------------------------------
-SAt_pruned = prune.fossils(tree = SAt$tree)
+SAt_pruned = prune.SAtree.to.ranges(tree = SAt$tree)
 plot(SAt_pruned)
 
 ## -----------------------------------------------------------------------------
